@@ -1,0 +1,22 @@
+{
+  "name": "palak-creation-portfolio",
+  "version": "1.0.0",
+  "description": "Luxury Photographer Portfolio Website for Palak Creation",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "photography",
+    "portfolio",
+    "luxury",
+    "wedding"
+  ],
+  "author": "Palak Creation",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  }
+}
